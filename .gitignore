@@ -1,0 +1,4 @@
+*.log
+.vscode/*
+shred-stats
+.idea
